@@ -1,0 +1,8 @@
+{
+  "name": "Quản lý Lịch công tác tuần - Phòng Văn hóa - Xã hội",
+  "description": "Hệ thống quản lý, thống kê và xuất văn bản lịch công tác tuần của Phòng Văn hóa - Xã hội, UBND xã Cù Lao Giêng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
